@@ -3,8 +3,18 @@
   padding: 0;
   box-sizing: border-box;
 }
-body {
-  background-color: #222;
-  color: #fff;
-  font-family: system-ui;
+
+
+body{           
+    width: max-content;  
+    background-color: #222;
+    color: #fff;    
+    height: 100dhv;
+    
+}
+
+button{
+    border: 0;
+    padding: 6px;        
+    cursor: pointer;
 }
